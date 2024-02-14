@@ -35,7 +35,14 @@ An overview of how you are going to implement this project goes here
 ### Languages and Tools
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
-<img src="https://cdn.worldvectorlogo.com/logos/react-native-1.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
+<img src="https://cdn.worldvectorlogo.com/logos/react-native-1.svg" title="React Native" alt="React Native" width="120" height="120"/>&nbsp;
+<img src="https://cdn.worldvectorlogo.com/logos/nodejs.svg" title="Nodejs" alt="Nodejs" width="120" height="120"/>&nbsp;
+<img src="https://cdn.worldvectorlogo.com/logos/fastapi-1.svg" title="FastAPI" alt="FastAPI" width="120" height="120"/>&nbsp;
+<img src="https://cdn.worldvectorlogo.com/logos/tensorflow-2.svg" title="Tensorflow" alt="Tensorflow" width="120" height="120"/>&nbsp;
+<img src="https://cdn.worldvectorlogo.com/logos/firebase-1.svg" title="firebase" alt="firebase" width="120" height="120"/>&nbsp;
+<img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-2.svg" title="Mongodb" alt="Mongodb" width="120" height="120"/>&nbsp;
+<img src="https://cdn.worldvectorlogo.com/logos/figma-5.svg" title="Figma" alt="Figma" width="120" height="120"/>&nbsp;
+
 
 For icons please refer - https://devicon.dev 
  
