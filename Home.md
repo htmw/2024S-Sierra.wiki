@@ -78,8 +78,8 @@ For icons please refer - https://devicon.dev
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/htmw/2024S-Sierra/blob/main/Personas/persona1.png)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/htmw/2024S-Sierra/blob/main/Personas/persona2.png)
 <br/> 
-[Persona 3]()
+[Persona 3](https://github.com/htmw/2024S-Sierra/blob/main/Personas/persona3.png)
