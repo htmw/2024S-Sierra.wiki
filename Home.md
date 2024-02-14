@@ -30,6 +30,8 @@ FreshLens is a mobile application solution that uses advanced deep learning algo
 
 An overview of how you are going to implement this project goes here
 
+![Project Design Overview](https://github.com/htmw/2024S-Sierra/blob/main/Figma%20Design/Home%20Page.png?raw=true)
+
 ***
 
 ### Languages and Tools
