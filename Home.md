@@ -69,7 +69,7 @@ For icons please refer - https://devicon.dev
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF]() | <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/TEAM%20AGREEMENT/TEAM%20WORKING%20AGREEMENT.pdf">Download Team Working Agreement as Word Document</a>
 
 
 ***
