@@ -12,14 +12,18 @@ FreshLens is a mobile application solution that uses advanced deep learning algo
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Sierra/blob/main/Teammembers/Aishwarya.jpeg" width="250"><br />Aishwarya Kongari | Machine Learning Engineer </td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Sierra/blob/main/Teammembers/Ashish.jpeg" width="250"><br />Ashish Padma | Machine Learning Engineer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Sierra/blob/main/Teammembers/Ashok.jpeg" width="250"><br />Banoth Ashok | Backend Developer</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td> 
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Sierra/blob/main/Teammembers/Satish.jpeg" width="250"><br />Satish kumar reddy indla | Developer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Sierra/blob/main/Teammembers/chandu.JPG" width="250"><br />Chandu Pentela | Project Manager</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Sierra/blob/main/Teammembers/poojitha.jpeg" width="250"><br />Poojitha chinthala | Machine Learning Engineer</td> 
+  </tr>
+  <tr>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Sierra/blob/main/Teammembers/prakesh.jpeg" width="250"><br />Jaya Venkata Vara Sai Prakash Perumalla | Backend Developer </td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Sierra/blob/main/Teammembers/sushmitha.jpeg" width="250"><br />Sushmitha Reddy Poddaturu | Machine Learning Engineer </td>
   </tr>
 </table>
 
@@ -30,7 +34,7 @@ FreshLens is a mobile application solution that uses advanced deep learning algo
 
 An overview of how you are going to implement this project goes here
 
-<img src="https://github.com/htmw/2024S-Sierra/blob/main/Figma%20Design/Home%20Page.png?raw=true" width="300">
+<img src="https://github.com/htmw/2024S-Sierra/blob/main/Figma%20Design/home%20page.png?raw=true" width="300">
 
 ***
 
@@ -60,14 +64,13 @@ For icons please refer - https://devicon.dev
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]() 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/I4NVjp5mP6M) 
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint1/FRESHLENS%20sprint1.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint1/FRESHLENS%20sprint1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
+### Retrospective
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/_efcpzUXWgw) 
 
-### Sprint Burndown Charts and Completed Tasks
-
-1. [Sprint 1 Completed Tasks]()
 
 ### Team Working Agreement
 
