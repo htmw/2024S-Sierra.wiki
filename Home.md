@@ -6,6 +6,7 @@
 
 FreshLens is a mobile application solution that uses advanced deep learning algorithms to identify fruits and vegetables from the capture of pictures by the user's device. The algorithm identifies and gives the calories and nutritional content of the scanned item and the information is saved over time it gives an in-depth analysis of the user’s dietary habits. 
 
+[Project Description as PDF]() |  [Download Project Description as Word Document]()
 ***
 
 ## Team Members
@@ -68,15 +69,34 @@ For icons please refer - https://devicon.dev
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint1/FRESHLENS%20sprint1.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint1/FRESHLENS%20sprint1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
-### Retrospective
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/_efcpzUXWgw) 
+2. [Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
+<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br /> 2c. [Link to Prototype]()
+<br/> 2d. [Demo Video]()
+<br/> 2e. [Sprint 2 Source Code]()
 
+## Sprint Burndown Charts and Completed Tasks
+1. [Sprint 1 Completed Tasks]()
+2. [Sprint 2 Completed Tasks]() | [Sprint 2 Burndown Chart]()
+
+### Retrospective
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/_efcpzUXWgw) | [Download Retrospective 1 Video]()
+2. [Watch Retrospective 2]() | [Download Retrospective 2 Video]()
 
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-Sierra/blob/main/TEAM%20AGREEMENT/TEAM%20WORKING%20AGREEMENT.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/raw/main/TEAM%20AGREEMENT/TEAM%20WORKING%20AGREEMENT.docx">Download Team Working Agreement as Word Document</a>
 
 
+***
+
+## Architecture/UML Diagrams
+
+[Conceptual Architecture Diagram]()
+<br/>
+[Sequence Diagram]()
+<br/>
 ***
 
 
@@ -88,3 +108,12 @@ For icons please refer - https://devicon.dev
 [Persona 2](https://github.com/htmw/2024S-Sierra/blob/main/Personas/persona2.png)
 <br/> 
 [Persona 3](https://github.com/htmw/2024S-Sierra/blob/main/Personas/persona3.png)
+
+## User Stories
+[User Stories as PDF]() | [User Stories as Excel]()
+
+## Acceptance Criteria
+[Acceptance Criteria as PDF]() | [Acceptance Criteria as Excel]()
+
+## Test Cases
+[Test Cases as PDF]() | [Test Cases as Excel]()
