@@ -111,7 +111,7 @@ For icons please refer - https://devicon.dev
 [User Stories as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/User_Stories%20-%20Freshlens.pdf) | [User Stories as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/User_Stories%20freshlens.xlsx)
 
 ## Acceptance Criteria
-[Acceptance Criteria as PDF](https://github.com/htmw/2024S-Sierra/blob/main/User_Stories%20.pdf) | [Acceptance Criteria as Excel](https://github.com/htmw/2024S-Sierra/blob/main/User_Stories.xlsx)
+[Acceptance Criteria as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Acceptance_criteria.pdf) | [Acceptance Criteria as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Acceptance_criteria.xlsx)
 
 ## Test Cases
-[Test Cases as PDF](https://github.com/htmw/2024S-Sierra/blob/main/User_Stories%20.pdf) | [Test Cases as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Test%20Cases%20%20-%20Sierra.xlsx)
+[Test Cases as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Test%20Cases%20%20-%20Sierra.pdf) | [Test Cases as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Test%20Cases%20%20-%20Sierra.xlsx)
