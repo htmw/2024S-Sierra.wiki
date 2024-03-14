@@ -6,7 +6,7 @@
 
 FreshLens is a mobile application solution that uses advanced deep learning algorithms to identify fruits and vegetables from the capture of pictures by the user's device. The algorithm identifies and gives the calories and nutritional content of the scanned item and the information is saved over time it gives an in-depth analysis of the user’s dietary habits. 
 
-[Project Description as PDF]() |  [Download Project Description as Word Document]()
+[Project Description as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Project%20Description%20-%20sierra%20freshlens.pdf) |  [Download Project Description as Word Document](https://github.com/htmw/2024S-Sierra/blob/main/Project%20Description%20-%20sierra%20freshlens.docx)
 ***
 
 ## Team Members
