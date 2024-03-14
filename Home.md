@@ -6,7 +6,7 @@
 
 FreshLens is a mobile application solution that uses advanced deep learning algorithms to identify fruits and vegetables from the capture of pictures by the user's device. The algorithm identifies and gives the calories and nutritional content of the scanned item and the information is saved over time it gives an in-depth analysis of the user’s dietary habits. 
 
-[Project Description as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Project%20Description%20-%20sierra%20freshlens.pdf) |  [Download Project Description as Word Document](https://github.com/htmw/2024S-Sierra/blob/main/Project%20Description%20-%20sierra%20freshlens.docx)
+[Project Description as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Project%20Description/Project%20Description%20-%20sierra%20freshlens.pdf) |  [Download Project Description as Word Document](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Project%20Description/Project%20Description%20-%20sierra%20freshlens.docx)
 ***
 
 ## Team Members
@@ -76,12 +76,11 @@ For icons please refer - https://devicon.dev
 <br/> 2d. [Sprint 2 Source Code]()
 
 ## Sprint Burndown Charts and Completed Tasks
-1. [Sprint 1 Completed Tasks]()
-2. [Sprint 2 Completed Tasks]() | [Sprint 2 Burndown Chart]()
+2. [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%202%20Completed%20Tasks%20Freshlens.jpeg) | [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Burndown%20Chart%20Freshlens.png)
 
 ### Retrospective
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/_efcpzUXWgw) | [Download Retrospective 1 Video]()
-2. [Watch Retrospective 2]() | [Download Retrospective 2 Video]()
+1. [Watch Retrospective 1](https://youtu.be/_efcpzUXWgw) | [Download Retrospective 1 Video]()
+2. [Watch Retrospective 2](https://www.youtube.com/watch?v=YuTmXlPuMf8) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Retrospective/Retrospective%202%20freshlens.mp4)
 
 ### Team Working Agreement
 
@@ -92,9 +91,9 @@ For icons please refer - https://devicon.dev
 
 ## Architecture/UML Diagrams
 
-[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Sierra/blob/main/Conceptual%20Diagram.jpeg)
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Conceptual%20Diagram.jpeg)
 <br/>
-[Sequence Diagram](https://github.com/htmw/2024S-Sierra/blob/main/Sequence%20diagram.jpeg)
+[Sequence Diagram](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sequence%20diagram.jpeg)
 <br/>
 ***
 
