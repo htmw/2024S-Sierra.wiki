@@ -69,7 +69,7 @@ For icons please refer - https://devicon.dev
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint1/FRESHLENS%20sprint1.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint1/FRESHLENS%20sprint1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
-2. [Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
+2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=qICtG8KmaZE) | [Download Presentation 2 Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Sprint/sprint%202%20freshlens.mp4)
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint2/FRESHLENS%20sprint2.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint2/FRESHLENS%20sprint2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br/> 2c. [Demo Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Demo%20Video/Demo%20Video%201.mp4)
