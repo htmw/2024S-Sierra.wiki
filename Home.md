@@ -72,9 +72,8 @@ For icons please refer - https://devicon.dev
 2. [Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
 <br />2a. [View Deliverable 2 Presentation Slides as PDF]()
 <br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br /> 2c. [Link to Prototype]()
-<br/> 2d. [Demo Video]()
-<br/> 2e. [Sprint 2 Source Code]()
+<br/> 2c. [Demo Video]()
+<br/> 2d. [Sprint 2 Source Code]()
 
 ## Sprint Burndown Charts and Completed Tasks
 1. [Sprint 1 Completed Tasks]()
@@ -93,9 +92,9 @@ For icons please refer - https://devicon.dev
 
 ## Architecture/UML Diagrams
 
-[Conceptual Architecture Diagram]()
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Sierra/blob/main/Conceptual%20Diagram.jpeg)
 <br/>
-[Sequence Diagram]()
+[Sequence Diagram](https://github.com/htmw/2024S-Sierra/blob/main/Sequence%20diagram.jpeg)
 <br/>
 ***
 
@@ -110,10 +109,10 @@ For icons please refer - https://devicon.dev
 [Persona 3](https://github.com/htmw/2024S-Sierra/blob/main/Personas/persona3.png)
 
 ## User Stories
-[User Stories as PDF]() | [User Stories as Excel]()
+[User Stories as PDF](https://github.com/htmw/2024S-Sierra/blob/main/User_Stories%20.pdf) | [User Stories as Excel](https://github.com/htmw/2024S-Sierra/blob/main/User_Stories.xlsx)
 
 ## Acceptance Criteria
-[Acceptance Criteria as PDF]() | [Acceptance Criteria as Excel]()
+[Acceptance Criteria as PDF](https://github.com/htmw/2024S-Sierra/blob/main/User_Stories%20.pdf) | [Acceptance Criteria as Excel](https://github.com/htmw/2024S-Sierra/blob/main/User_Stories.xlsx)
 
 ## Test Cases
-[Test Cases as PDF]() | [Test Cases as Excel]()
+[Test Cases as PDF](https://github.com/htmw/2024S-Sierra/blob/main/User_Stories%20.pdf) | [Test Cases as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Test%20Cases%20%20-%20Sierra.xlsx)
