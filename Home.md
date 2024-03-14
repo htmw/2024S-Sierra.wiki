@@ -70,10 +70,10 @@ For icons please refer - https://devicon.dev
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint1/FRESHLENS%20sprint1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint2/FRESHLENS%20sprint2.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint2/FRESHLENS%20sprint2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br/> 2c. [Demo Video]()
-<br/> 2d. [Sprint 2 Source Code]()
+<br/> 2d. [Sprint 2 Frontend Code](https://github.com/htmw/2024S-Sierra/tree/frontend) | [Sprint 2 Machine Learning Code](https://github.com/htmw/2024S-Sierra/tree/Machine-Learning)
 
 ## Sprint Burndown Charts and Completed Tasks
 2. [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%202%20Completed%20Tasks%20Freshlens.jpeg) | [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Burndown%20Chart%20Freshlens.png)
