@@ -108,7 +108,7 @@ For icons please refer - https://devicon.dev
 [Persona 3](https://github.com/htmw/2024S-Sierra/blob/main/Personas/persona3.png)
 
 ## User Stories
-[User Stories as PDF](https://github.com/htmw/2024S-Sierra/blob/main/User_Stories%20.pdf) | [User Stories as Excel](https://github.com/htmw/2024S-Sierra/blob/main/User_Stories.xlsx)
+[User Stories as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/User_Stories%20-%20Freshlens.pdf) | [User Stories as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/User_Stories%20freshlens.xlsx)
 
 ## Acceptance Criteria
 [Acceptance Criteria as PDF](https://github.com/htmw/2024S-Sierra/blob/main/User_Stories%20.pdf) | [Acceptance Criteria as Excel](https://github.com/htmw/2024S-Sierra/blob/main/User_Stories.xlsx)
