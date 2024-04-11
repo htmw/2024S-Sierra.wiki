@@ -88,7 +88,7 @@ For icons please refer - https://devicon.dev
 ### Retrospective
 1. [Watch Retrospective 1](https://youtu.be/_efcpzUXWgw) | [Download Retrospective 1 Video]()
 2. [Watch Retrospective 2](https://www.youtube.com/watch?v=YuTmXlPuMf8) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Retrospective/Retrospective%202%20freshlens.mp4)
-3. [Watch Retrospective 3](https://www.youtube.com/watch?v=ctSu5kK72NY) | [Download Retrospective 3 Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Retrospective/Retrospective%202%20freshlens.mp4)
+3. [Watch Retrospective 3](https://www.youtube.com/watch?v=ctSu5kK72NY) | [Download Retrospective 3 Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Retrospective/Retrospective3.mp4)
 
 ### Team Working Agreement
 
@@ -124,4 +124,4 @@ For icons please refer - https://devicon.dev
 
 ## Test Cases
 [Sprint 2 Test Cases as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Test%20Cases%20%20-%20Sierra.pdf) | [Sprint 2 Test Cases as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Test%20Cases%20%20-%20Sierra.xlsx)
-[Sprint 3 Test Cases as PDF]() | [Sprint 3 Test Cases as Excel]()
+[Sprint 3 Test Cases as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Sprint%203%20Test%20case.pdf) | [Sprint 3 Test Cases as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Sprint%203%20Test%20case.xlsx)
