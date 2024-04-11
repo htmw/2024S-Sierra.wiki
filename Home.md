@@ -124,4 +124,5 @@ For icons please refer - https://devicon.dev
 
 ## Test Cases
 [Sprint 2 Test Cases as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Test%20Cases%20%20-%20Sierra.pdf) | [Sprint 2 Test Cases as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Test%20Cases%20%20-%20Sierra.xlsx)
+<br />
 [Sprint 3 Test Cases as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Sprint%203%20Test%20case.pdf) | [Sprint 3 Test Cases as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Sprint%203%20Test%20case.xlsx)
