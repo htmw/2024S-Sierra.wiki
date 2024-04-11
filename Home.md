@@ -59,7 +59,11 @@ An overview of how you are going to implement this project goes here
 For icons please refer - https://devicon.dev 
  
 ***
-
+Application Manuals
+<br />
+FreshLens Technical Paper
+<br />
+[Technical Paper as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Technical%20Report.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Technical%20Report.docx)
 
 ## CS691 - Spring 2024 Deliverables
 
@@ -78,7 +82,7 @@ For icons please refer - https://devicon.dev
 3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=7LaH3edhWUc) | [Download Presentation 3 Video]()
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint3/FRESHLENS%20sprint%203%20.pdf)
 <br />3b. <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint3/FRESHLENS%20sprint%203%20.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br/> 3c. [Download Demo Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Demo%20Video/Demo%20Video%201.mp4) | [Watch Demo Video](https://www.youtube.com/watch?v=0iGzFD47-Iw)
+<br/> 3c. [Download Demo Video]() | [Watch Demo Video](https://www.youtube.com/watch?v=0iGzFD47-Iw)
 <br/> 3d. [Sprint 3 Frontend Code](https://github.com/htmw/2024S-Sierra/tree/frontend) | [Sprint 3 Machine Learning Code](https://github.com/htmw/2024S-Sierra/tree/Machine-Learning)
 
 ## Sprint Burndown Charts and Completed Tasks
