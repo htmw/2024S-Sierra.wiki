@@ -79,15 +79,15 @@ For icons please refer - https://devicon.dev
 <br/> 2c. [Demo Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Demo%20Video/Demo%20Video%201.mp4)
 <br/> 2d. [Sprint 2 Frontend Code](https://github.com/htmw/2024S-Sierra/tree/frontend) | [Sprint 2 Machine Learning Code](https://github.com/htmw/2024S-Sierra/tree/Machine-Learning)
 
-3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=7LaH3edhWUc) | [Download Presentation 3 Video]()
+3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=7LaH3edhWUc) | [Download Presentation 3 Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Sprint/sprint%203.mp4)
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint3/FRESHLENS%20sprint%203%20.pdf)
 <br />3b. <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint3/FRESHLENS%20sprint%203%20.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br/> 3c. [Download Demo Video]() | [Watch Demo Video](https://www.youtube.com/watch?v=0iGzFD47-Iw)
+<br/> 3c. [Download Demo Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Demo%20Video/Demo%20Video%202.mp4) | [Watch Demo Video](https://www.youtube.com/watch?v=0iGzFD47-Iw)
 <br/> 3d. [Sprint 3 Frontend Code](https://github.com/htmw/2024S-Sierra/tree/frontend) | [Sprint 3 Machine Learning Code](https://github.com/htmw/2024S-Sierra/tree/Machine-Learning)
 
 ## Sprint Burndown Charts and Completed Tasks
 2. [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%202%20Completed%20Tasks%20Freshlens.jpeg) | [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Burndown%20Chart%20Freshlens.png)
-2. [Sprint 3 Completed Tasks]() | [Sprint 3 Burndown Chart]()
+2. [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%203%20Completed.pdf) | [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/burndown%20chart%20sprint%203.png)
 
 ### Retrospective
 1. [Watch Retrospective 1](https://youtu.be/_efcpzUXWgw) | [Download Retrospective 1 Video]()
