@@ -61,9 +61,8 @@ For icons please refer - https://devicon.dev
 ***
 ## Application Manuals
 
-#### FreshLens Technical Paper
+### FreshLens Technical Paper
 
-<br />
 [Technical Paper as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Technical%20Report.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Technical%20Report.docx)
 
 ## CS691 - Spring 2024 Deliverables
