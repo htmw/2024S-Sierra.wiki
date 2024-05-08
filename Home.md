@@ -59,11 +59,20 @@ An overview of how you are going to implement this project goes here
 For icons please refer - https://devicon.dev 
  
 ***
+# Freshlens - Final Artifacts
+## Final MVP Demo
+[Watch MVP Demo]() | [Download MVP Demo as MP4]()
+
 ## Application Manuals
-
-### FreshLens Technical Paper
-
-[Technical Paper as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Technical%20Report.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Technical%20Report.docx)
+### Deployment Manual
+[Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
+### User Manual
+[User Manual as PDF]() | [Download User Manual as Word Document]()
+### API Documentation
+[API Documentation as PDF]() | [Download API Documentation as a Word Document]()
+### Freshlens Technical Paper
+[Technical Paper as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Technical%20Report.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Technical%20Report.docx">Download Technical Paper as Word Document</a>
+## Application Manuals
 
 ## CS691 - Spring 2024 Deliverables
 
@@ -85,6 +94,13 @@ For icons please refer - https://devicon.dev
 <br/> 3c. [Download Demo Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Demo%20Video/Demo%20Video%202.mp4) | [Watch Demo Video](https://www.youtube.com/watch?v=0iGzFD47-Iw)
 <br/> 3d. [Sprint 3 Frontend Code](https://github.com/htmw/2024S-Sierra/tree/frontend) | [Sprint 3 Machine Learning Code](https://github.com/htmw/2024S-Sierra/tree/Machine-Learning) | [Sprint3 Backend Code](https://github.com/htmw/2024S-Sierra/tree/backend)
 
+### Sprint 4
+4. [Watch Deliverable 4 Presentation Video]() | [Download Presentation 4 Video]()
+<br />4a. [View Deliverable 4 Presentation Slides as PDF]()
+<br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<br/> 4c. [MVP Demo]() | [Download MVP Demo as MP4]()
+<br/> 4d. [MVP Source Code](https://github.com/htmw/2024S-Code-Avengers/tree/main/Codebase)
+
 ## Sprint Burndown Charts and Completed Tasks
 2. [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%202%20Completed%20Tasks%20Freshlens.jpeg) | [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Burndown%20Chart%20Freshlens.png)
 2. [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%203%20Completed.pdf) | [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/burndown%20chart%20sprint%203.png)
@@ -93,6 +109,7 @@ For icons please refer - https://devicon.dev
 1. [Watch Retrospective 1](https://youtu.be/_efcpzUXWgw) | [Download Retrospective 1 Video]()
 2. [Watch Retrospective 2](https://www.youtube.com/watch?v=YuTmXlPuMf8) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Retrospective/Retrospective%202%20freshlens.mp4)
 3. [Watch Retrospective 3](https://www.youtube.com/watch?v=ctSu5kK72NY) | [Download Retrospective 3 Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Retrospective/Retrospective3.mp4)
+4. [Watch Retrospective 4](https://www.youtube.com/watch?v=ctSu5kK72NY) | [Download Retrospective 4 Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Retrospective/Retrospective3.mp4)
 
 ### Team Working Agreement
 
@@ -108,6 +125,7 @@ For icons please refer - https://devicon.dev
 [Sequence Diagram](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sequence%20diagram.jpeg)
 <br/>
 [Class Diagram](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Class%20Diagram.jpeg)
+[UseCase Diagram]()
 ***
 
 
