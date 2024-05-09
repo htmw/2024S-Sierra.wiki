@@ -71,7 +71,7 @@ For icons please refer - https://devicon.dev
 ### API Documentation
 [API Documentation as PDF]() | [Download API Documentation as a Word Document]()
 ### Freshlens Technical Paper
-[Technical Paper as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Technical%20Report.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Technical%20Report.docx">Download Technical Paper as Word Document</a>
+[Technical Paper as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Freshlens%20Final%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Freshlens%20Final%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 ## Application Manuals
 
 ## CS691 - Spring 2024 Deliverables
@@ -99,11 +99,12 @@ For icons please refer - https://devicon.dev
 <br />4a. [View Deliverable 4 Presentation Slides as PDF]()
 <br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br/> 4c. [MVP Demo](https://www.youtube.com/watch?v=iKj4fpxWAGY) | [Download MVP Demo as MP4](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Demo%20Video/mvp%20demo.mp4)
-<br/> 4d. [MVP Source Code](https://github.com/htmw/2024S-Code-Avengers/tree/main/Codebase)
+<br/> 4d. [MVP Source Code](https://github.com/htmw/2024S-Sierra/tree/main/code)
 
 ## Sprint Burndown Charts and Completed Tasks
-2. [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%202%20Completed%20Tasks%20Freshlens.jpeg) | [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Burndown%20Chart%20Freshlens.png)
+1. [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%202%20Completed%20Tasks%20Freshlens.jpeg) | [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Burndown%20Chart%20Freshlens.png)
 2. [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%203%20Completed.pdf) | [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/burndown%20chart%20sprint%203.png)
+3. [Sprint 4 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%203%20Completed.pdf) | [Sprint 4 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/burndown%20chart%20sprint%203.png)
 
 ### Retrospective
 1. [Watch Retrospective 1](https://youtu.be/_efcpzUXWgw) | [Download Retrospective 1 Video]()
@@ -148,3 +149,4 @@ For icons please refer - https://devicon.dev
 [Sprint 2 Test Cases as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Test%20Cases%20%20-%20Sierra.pdf) | [Sprint 2 Test Cases as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Test%20Cases%20%20-%20Sierra.xlsx)
 <br />
 [Sprint 3 Test Cases as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Sprint%203%20Test%20case.pdf) | [Sprint 3 Test Cases as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Sprint%203%20Test%20case.xlsx)
+[Sprint 4 Test Cases as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Sprint%203%20Test%20case.pdf) | [Sprint 4 Test Cases as Excel](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/Sprint%203%20Test%20case.xlsx)
