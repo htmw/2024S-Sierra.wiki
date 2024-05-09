@@ -65,11 +65,11 @@ For icons please refer - https://devicon.dev
 
 ## Application Manuals
 ### Deployment Manual
-[Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
+[Deployment Manual as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Deployment%20Manual/FreshLens%20Deployment%20Guide.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Deployment%20Manual/FreshLens_%20Deployment%20Guide.docx)
 ### User Manual
 [User Manual as PDF]() | [Download User Manual as Word Document]()
 ### API Documentation
-[API Documentation as PDF]() | [Download API Documentation as a Word Document]()
+[API Documentation as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/API%20Documentation%20for%20FreshLens.pdf) | [Download API Documentation as a Word Document](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/API%20Documentation%20for%20FreshLens.docx)
 ### Freshlens Technical Paper
 [Technical Paper as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Freshlens%20Final%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Technical%20Report/Freshlens%20Final%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 ## Application Manuals
