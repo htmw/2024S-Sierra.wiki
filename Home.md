@@ -104,7 +104,7 @@ For icons please refer - https://devicon.dev
 ## Sprint Burndown Charts and Completed Tasks
 1. [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%202%20Completed%20Tasks%20Freshlens.jpeg) | [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Burndown%20Chart%20Freshlens.png)
 2. [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%203%20Completed.pdf) | [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/burndown%20chart%20sprint%203.png)
-3. [Sprint 4 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%203%20Completed.pdf) | [Sprint 4 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/burndown%20chart%20sprint%203.png)
+3. [Sprint 4 Completed Tasks](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%204%20Completion%20Chart%20.pdf) | [Sprint 4 Burndown Chart](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/Sprint%204%20Burndown%20Chart.jpeg)
 
 ### Retrospective
 1. [Watch Retrospective 1](https://youtu.be/_efcpzUXWgw) | [Download Retrospective 1 Video]()
