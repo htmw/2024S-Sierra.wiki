@@ -67,7 +67,7 @@ For icons please refer - https://devicon.dev
 ### Deployment Manual
 [Deployment Manual as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Deployment%20Manual/FreshLens%20Deployment%20Guide.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Deployment%20Manual/FreshLens_%20Deployment%20Guide.docx)
 ### User Manual
-[User Manual as PDF]() | [Download User Manual as Word Document]()
+[User Manual as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/User%20Manual%20for%20FreshLens.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Diagrams/User%20Manual%20for%20FreshLens.docx)
 ### API Documentation
 [API Documentation as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/API%20Documentation%20for%20FreshLens.pdf) | [Download API Documentation as a Word Document](https://github.com/htmw/2024S-Sierra/blob/main/Documentation/Artifacts/API%20Documentation%20for%20FreshLens.docx)
 ### Freshlens Technical Paper
