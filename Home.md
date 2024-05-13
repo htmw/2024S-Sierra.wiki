@@ -96,7 +96,7 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 4
 4. [Watch Deliverable 4 Presentation Video](https://youtu.be/aBzH7_tBKGw) | [Download Presentation 4 Video](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Sprint/Sprint%204.mp4)
-<br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint4/FRESHLENS%20sprint%204.pdf)
+<br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint4/FRESHLENS-final-sprint%204.pdf)
 <br />4b. <a id="raw-url" href="https://github.com/htmw/2024S-Sierra/blob/main/Sprints/Sprint4/FRESHLENS%20sprint%204.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br/> 4c. [Watch MVP Demo](https://www.youtube.com/watch?v=iKj4fpxWAGY) | [Download MVP Demo as MP4](https://github.com/htmw/2024S-Sierra/blob/main/Videos/Demo%20Video/mvp%20demo.mp4)
 <br/> 4d. [MVP Source Code](https://github.com/htmw/2024S-Sierra/tree/main/code)
